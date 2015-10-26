@@ -1,4 +1,4 @@
-[Home](Home)
+[[Home]]
 ***
 # Webida 에 오신 것을 환영합니다!
 
@@ -29,8 +29,8 @@ Webida 시스템은 앱 개발자 뿐만이 아니라 앱 사용자들에게도 
 
 이 문서는 크게
 
-* [HTML5 앱 개발자 가이드](HTML5 앱 개발자 가이드)
-* [Webida 앱 개발자 가이드](Webida 앱 개발자 가이드)
+* [[HTML5 앱 개발자 가이드]]
+* [[Webida 앱 개발자 가이드]]
 
 두 부분으로 구성되어 있습니다.
 
@@ -41,7 +41,7 @@ Webida 시스템은 앱 개발자 뿐만이 아니라 앱 사용자들에게도 
 * IDE: 작업공간 중 하나를 열어 앱을 작성하고 테스트 합니다. 이를 위한 다양한 편의 기능을 제공합니다.
 * Deploy: 작성한 앱을 Webida 시스템으로 배포합니다. 배포시 생성되는 URL로 앱을 구동할 수 있습니다.
 
-'HTML5 앱 개발자 가이드'는 [Quick Guides](Quick Guides)와 [System Apps Manuals](System Apps Manuals) 두 부분으로 구성되어 있습니다.
+'HTML5 앱 개발자 가이드'는 [[Quick Guides]]와 [[System Apps Manuals]] 두 부분으로 구성되어 있습니다.
 
 한편, 'Webida 앱'이란 Webida 서버 측 API를 사용하여 좀 더 강력한 기능을 구현한 특별한 HTML5 앱을 말합니다. 예를 들면, Webida 파일 시스템 API를 사용하면 클라이언트 앱도 서버 쪽에 자신의 상태를 파일로 저장했다가 복원할 수 있습니다. Webida 앱을 개발하기 위해서 추가적으로 알아야 할 각종 API와 앱 인증 규약 등의 내용이 이 문서의 두번째 부분인 'Webida 앱 개발자 가이드'에 정리되어 있습니다. (물론, Webida 앱도 HTML5 앱의 일종이므로 Webida 시스템 앱들을 이용해서 개발하게 될 것입니다.)
 
