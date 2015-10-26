@@ -1,5 +1,5 @@
 [[Home]]<br>
-┗ [[HTML5 앱 개발자 가이드]]
+┗ [[HTML5 App Developer's Guide]]
 ***
 ## HTML5 앱 개발자 가이드
 
