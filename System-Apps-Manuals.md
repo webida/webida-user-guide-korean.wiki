@@ -2,9 +2,9 @@
 
 이 문서에서는 웹이다 시스템 위에서 HTML5 앱을 작성, 테스트, 배포, 사용하기 위해 사용되는 네 가지 시스템 앱들의 기능에 대해 자세히 설명합니다.
 
-* Desktop
-* DevCenter
-* IDE
-* Deploy
+* [[Desktop]]
+* [[DevCenter]]
+* [[IDE]]
+* [[Deploy]]
 
 본 문서 상의 오류나 각종 질문은 help@webida.org로 메일 주시기 바랍니다.
