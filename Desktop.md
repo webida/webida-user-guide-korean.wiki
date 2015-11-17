@@ -13,6 +13,7 @@ Desktop 앱의 주된 역할은 일반 PC 운영체제의 바탕화면의 역할
   * 사용자 계정 및 프로필 설정
 
 ![image](https://cloud.githubusercontent.com/assets/3524235/11210308/aa149306-8d6a-11e5-88a8-6b1d469103d1.png)
+
 그림 1 - Desktop 앱
 
 # 사용자 프로필 및 계정 설정
@@ -31,4 +32,5 @@ Desktop에서 Settings 아이콘을 클릭하여 사용자 프로필과 계정 �
   * 계정 삭제
 
 ![image](https://cloud.githubusercontent.com/assets/3524235/11210345/eb80b572-8d6a-11e5-81e6-f52ffcc0ce1b.png)
+
 그림 2 - 설정창
