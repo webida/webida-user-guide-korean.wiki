@@ -1,7 +1,3 @@
-[[Home]]<br>
-┗ [[HTML5 App Developer's Guide]]<br>
-  ┗ [[Quick Guides]]
-***
 ## HTML5 앱 개발 과정 간략히 살펴보기
 
 이 문서에서는 Webida 시스템 앱들을 사용하여 HTML5 앱을 개발하는 과정을 간략히 살펴 보겠습니다. 다음과 같은 단계들을 거쳐 앱을 개발하게 됩니다.
